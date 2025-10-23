@@ -1,1 +1,2 @@
 Commit #1 by Turya Biswas at 2025-10-23T06:19:46: added form validation
+Commit #2 by Effaz Rayhan at 2025-10-23T16:25:20: refactored component
