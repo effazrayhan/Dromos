@@ -5,3 +5,4 @@ Commit #4 by Effaz Rayhan at 2025-10-26T19:20:52: fixed mobile layout
 Commit #5 by Turya Biswas at 2025-10-26T22:43:53: fixed memory leak
 Commit #6 by Effaz Rayhan at 2025-11-01T07:20:02: optimized queries
 Commit #7 by Effaz Rayhan at 2025-11-02T08:07:06: updated dependencies
+Commit #8 by Effaz Rayhan at 2025-11-02T19:40:21: updated docs
