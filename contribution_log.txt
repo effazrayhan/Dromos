@@ -8,3 +8,4 @@ Commit #7 by Effaz Rayhan at 2025-11-02T08:07:06: updated dependencies
 Commit #8 by Effaz Rayhan at 2025-11-02T19:40:21: updated docs
 Commit #9 by Effaz Rayhan at 2025-11-05T16:51:48: implemented core auth
 Commit #10 by Turya Biswas at 2025-11-11T03:28:37: cleaned up code
+Commit #11 by Turya Biswas at 2025-11-17T18:01:25: fixed mobile layout
