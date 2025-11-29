@@ -11,3 +11,4 @@ Commit #10 by Turya Biswas at 2025-11-11T03:28:37: cleaned up code
 Commit #11 by Turya Biswas at 2025-11-17T18:01:25: fixed mobile layout
 Commit #12 by Effaz Rayhan at 2025-11-18T09:41:43: fixed memory leak
 Commit #13 by Effaz Rayhan at 2025-11-23T07:48:09: added dashboard feature
+Commit #14 by Turya Biswas at 2025-11-29T15:31:40: fixed styling
