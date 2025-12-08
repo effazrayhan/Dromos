@@ -16,3 +16,4 @@ Commit #15 by Turya Biswas at 2025-12-05T11:17:54: fixed header bug
 Commit #16 by Turya Biswas at 2025-12-06T19:32:42: fixed styling
 Commit #17 by Effaz Rayhan at 2025-12-07T02:45:06: implemented core auth
 Commit #18 by Effaz Rayhan at 2025-12-08T08:07:09: fixed memory leak
+Commit #19 by Effaz Rayhan at 2025-12-08T11:20:15: updated docs
