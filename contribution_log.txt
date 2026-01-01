@@ -20,3 +20,4 @@ Commit #19 by Effaz Rayhan at 2025-12-08T11:20:15: updated docs
 Commit #20 by Turya Biswas at 2025-12-09T19:54:42: fixed styling
 Commit #21 by Turya Biswas at 2025-12-19T20:40:40: refactored component
 Commit #22 by Turya Biswas at 2025-12-24T23:43:51: updated docs
+Commit #23 by Effaz Rayhan at 2026-01-02T05:01:24: added form validation
