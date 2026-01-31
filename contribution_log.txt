@@ -28,3 +28,4 @@ Commit #27 by Effaz Rayhan at 2026-01-17T22:30:36: resolved merge conflicts
 Commit #28 by Turya Biswas at 2026-01-25T16:06:09: resolved merge conflicts
 Commit #29 by Turya Biswas at 2026-01-30T06:35:07: integrated library
 Commit #30 by Turya Biswas at 2026-01-30T22:25:44: added dashboard feature
+Commit #31 by Turya Biswas at 2026-01-31T17:50:14: optimized queries
