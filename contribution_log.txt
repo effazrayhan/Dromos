@@ -34,3 +34,4 @@ Commit #33 by Effaz Rayhan at 2026-02-02T05:56:30: implemented core auth
 Commit #34 by Effaz Rayhan at 2026-02-02T23:21:54: updated docs
 Commit #35 by Turya Biswas at 2026-02-06T02:53:38: refactored component
 Commit #36 by Turya Biswas at 2026-02-09T23:53:30: refactored component
+Commit #37 by Effaz Rayhan at 2026-02-13T17:25:36: added form validation
