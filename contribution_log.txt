@@ -44,3 +44,4 @@ Commit #43 by Effaz Rayhan at 2026-03-20T13:05:48: integrated library
 Commit #44 by Turya Biswas at 2026-03-26T05:37:00: resolved merge conflicts
 Commit #45 by Effaz Rayhan at 2026-04-01T15:26:50: added form validation
 Commit #46 by Effaz Rayhan at 2026-04-01T18:21:27: added error handling
+Commit #47 by Turya Biswas at 2026-04-08T06:25:13: implemented core auth
