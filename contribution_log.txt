@@ -48,3 +48,4 @@ Commit #47 by Turya Biswas at 2026-04-08T06:25:13: implemented core auth
 Commit #48 by Turya Biswas at 2026-04-09T21:48:43: cleaned up code
 Commit #49 by Effaz Rayhan at 2026-04-10T01:17:21: added form validation
 Commit #50 by Turya Biswas at 2026-04-10T14:12:38: resolved merge conflicts
+Commit #51 by Turya Biswas at 2026-04-11T20:23:29: updated docs
