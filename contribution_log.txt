@@ -51,3 +51,4 @@ Commit #50 by Turya Biswas at 2026-04-10T14:12:38: resolved merge conflicts
 Commit #51 by Turya Biswas at 2026-04-11T20:23:29: updated docs
 Commit #52 by Turya Biswas at 2026-04-14T09:55:35: fixed memory leak
 Commit #53 by Turya Biswas at 2026-04-14T20:56:57: added dashboard feature
+Commit #54 by Effaz Rayhan at 2026-04-15T22:53:44: fixed mobile layout
