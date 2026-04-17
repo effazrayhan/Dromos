@@ -53,3 +53,4 @@ Commit #52 by Turya Biswas at 2026-04-14T09:55:35: fixed memory leak
 Commit #53 by Turya Biswas at 2026-04-14T20:56:57: added dashboard feature
 Commit #54 by Effaz Rayhan at 2026-04-15T22:53:44: fixed mobile layout
 Commit #55 by Effaz Rayhan at 2026-04-17T05:48:40: refactored component
+Commit #56 by Effaz Rayhan at 2026-04-17T20:06:36: optimized queries
